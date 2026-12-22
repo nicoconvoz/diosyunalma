@@ -1,0 +1,8 @@
+Modos originales y compensados 32611 32610
+Piso para cualquier fase de cierre 30486
+Espejo con bloques reales 6.661338147750939e-16
+Mapeo del cuenco 4.547473508864641e-13
+Retorno de dos medios recorridos 1.3322676295501878e-15
+Sin tabla de ceros en la construcción
+pasos/unidad 64 error máx balance por sección 1.0436096431476471e-14 salida 0.9999999999999929 en vuelo 0.0 cuantiles de llegada [427, np.float64(2918.6875), np.float64(2927.25), np.float64(2936.0)]
+pasos/unidad 128 error máx balance por sección 1.176836406102666e-14 salida 0.999999999999992 en vuelo 0.0 cuantiles de llegada [427, np.float64(2918.4609375), np.float64(2927.1484375), np.float64(2936.2109375)]

@@ -1,0 +1,6 @@
+pulso fase False retardos True E puerto 0.7318899198012967 E otros 0.2681100801987024 E total 0.9999999999999991 error onda 1.3302321102561432
+pulso fase True retardos False E puerto 0.004700294522538926 E otros 0.9952997054774982 E total 1.0000000000000377 error onda 1.0
+pulso fase True retardos True E puerto 0.9999999999999869 E otros 4.719252826040322e-29 E total 0.9999999999999869 error onda 6.550315988884061e-15
+señal compleja fase False retardos True E puerto 0.7318899198012973 E otros 0.2681100801987024 E total 0.9999999999999996 error onda 1.3302321102561432
+señal compleja fase True retardos False E puerto 0.0037190089016469552 E otros 0.9962809910983547 E total 1.0000000000000018 error onda 0.9999813410921005
+señal compleja fase True retardos True E puerto 1.0 E otros 1.8822311285510633e-30 E total 1.0 error onda 1.3197834640578107e-15

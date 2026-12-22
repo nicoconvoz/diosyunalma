@@ -1,0 +1,24 @@
+(59, False) 19 [14.13403 21.0198  25.01267]
+(1000, False) 21 [14.13466 21.02169 25.01146]
+RMS por decena [0.00321138 0.00382021]
+(10000, False) 21 [14.13476 21.02212 25.01079]
+RMS por decena [0.00076682 0.00128916]
+(100000, False) 21 [14.13472 21.02202 25.0109 ]
+RMS por decena [0.00017766 0.00045497]
+(100000, True) 120 [10.26601 10.82215 11.31991]
+Error máximo de síntesis 2.4364510409213835e-11
+Error máximo frente a referencia 0.001132291313041378
+Separación mínima 1.442019467810141
+Conteo esperado 21
+Desvío global 0.00034944763161592755
+Cota de cambio por tolerancia relativa 0.1% 0.0829242882832287
+Control con coeficientes redondeados a 6 decimales 0.001132409387182065
+Menor anclaje 8.884217299127034
+Escucha 32 7 error max -
+Escucha 64 15 error max -
+Escucha 128 19 error max -
+Escucha 256 21 error max 0.004989839415841857
+Escucha 512 21 error max 0.0009256387054819015
+Error eco frente a cadena 0.00029957641805822277
+Rigideces perturbadas 0.001 Peor error en 1000 ensayos 0.04192269168399321
+Rigideces perturbadas 0.01 Peor error en 1000 ensayos 0.4957666297635086

@@ -1,0 +1,3 @@
+160 0 False mínimos 88 bajo umbral 1 error max - cota amplitud sin permutar nan
+160 48 False mínimos 89 bajo umbral 79 error max 5.4569682106375694e-12 cota amplitud sin permutar 6.428260730394893e-11
+160 48 True mínimos 89 bajo umbral 0 error max - cota amplitud sin permutar -

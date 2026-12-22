@@ -1,0 +1,56 @@
+🥁 EL TAMBOR — la espiral como parche: BOOM en el centro, TAK en el aro
+   coordenada radial del parche: log n · el aro es el ojo, el centro los
+   primeros términos · predicciones pre-registradas en el encabezado del código
+
+§1 · el mapa del timbre: golpes del centro al aro (frecuencia medida a ciegas)
+
+      n golpeado    tono medido    ln(n) predicho    fuerza 1/√n    timbre
+          2        0.7330          0.6931          0.7071       BOOM — grave, con cuerpo
+          5        1.6232          1.6094          0.4472       BOOM — grave, con cuerpo
+         20        2.9845          2.9957          0.2236       tum — medio
+        100        4.6077          4.6052          0.1000       tum — medio
+        400        6.0214          5.9915          0.0500       tak — brillante
+       1591        7.3827          7.3721          0.0251       TAK — agudo, seco (aro)
+   ⟹ misma energía = misma altura de barra; lo único que cambia del centro
+     al aro es el TONO. La trampa del capitán, confirmada: timbre, no fuerza.
+
+§2 · el viaje de ida y vuelta: golpes espejo n ↔ τ/n
+
+   el tono total del parche: ln τ = 7.3725
+      n      compañero τ/n     tono n + tono compañero
+        2         796              7.3827
+        5         318              7.3827
+       20          80              7.3827
+       50          32              7.3827
+   ⟹ los pares espejados suman SIEMPRE el tono entero: la onda que va del
+     borde al punto y la que vuelve son las dos mitades del mismo tono.
+
+§3 · ¿quién golpea la guitarra? la profundidad del canto, proyectada tono a tono
+   el canto |Z(t)| suena entero; su LOGARITMO debería sonar solo donde
+   golpean los primos y sus potencias — los compuestos, mudos.
+
+      m      |proyección medida|    predicho p^(−k/2)/(2k)    posición
+       2          0.3524                 0.3536              primo 2
+       3          0.2881                 0.2887              primo 3
+       4          0.1238                 0.1250              potencia 2^2
+       5          0.2245                 0.2236              primo 5
+       6          0.0034                 0.0000              compuesto — debería callar
+       7          0.1886                 0.1890              primo 7
+       8          0.0584                 0.0589              potencia 2^3
+       9          0.0834                 0.0833              potencia 3^2
+      10          0.0043                 0.0000              compuesto — debería callar
+      11          0.1529                 0.1508              primo 11
+      12          0.0023                 0.0000              compuesto — debería callar
+      13          0.1391                 0.1387              primo 13
+      14          0.0023                 0.0000              compuesto — debería callar
+      15          0.0018                 0.0000              compuesto — debería callar
+      16          0.0324                 0.0312              potencia 2^4
+      17          0.1211                 0.1213              primo 17
+      18          0.0027                 0.0000              compuesto — debería callar
+      19          0.1146                 0.1147              primo 19
+      20          0.0028                 0.0000              compuesto — debería callar
+
+   promedio de |proyección|: primos y potencias 0.1234 (19 tonos) · compuestos 0.0031 (20 tonos)
+   razón señal/silencio: 39.6×
+
+🖼️  lámina escrita: galeria/laminas/10-el-telar/el-tambor.svg

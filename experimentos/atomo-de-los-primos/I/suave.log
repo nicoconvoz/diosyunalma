@@ -1,0 +1,20 @@
+THE BLANKET — the atom woven from the notes' own density (V0 = 6.283)
+
+  k   level of the woven atom   measured station   error
+   1        12.906                 14.1349         -8.69%
+   2        20.127                 21.0211         -4.25%
+   3        24.838                 25.0044         -0.67%
+   4        29.284                 30.4282         -3.76%
+   5        33.110                 32.9422         +0.51%
+   6        36.845                 37.5872         -1.97%
+   7        40.251                 40.9264         -1.65%
+   8        43.610                 43.3211         +0.67%
+   9        46.754                 48.0105         -2.62%
+  10        49.870                 49.7752         +0.19%
+
+rms deviation over ten levels: 0.797 raw, 0.572 after the one
+calibration constant (quantization offset +0.556)
+
+the smooth blanket holds the average shape; the level-by-level
+residue is the fluctuation the orbits carry - no smooth blanket
+can hold the primes themselves.

@@ -1,0 +1,4 @@
+(64, False, True) mínimos 79 bajo umbral 79 peor error 3.514964731721193e-06
+(128, False, True) mínimos 79 bajo umbral 79 peor error 6.741296942891495e-08
+(128, True, True) mínimos 78 bajo umbral 0 peor error -
+(128, False, False) mínimos 95 bajo umbral 0 peor error -

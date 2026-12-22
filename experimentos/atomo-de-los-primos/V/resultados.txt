@@ -1,0 +1,6 @@
+sincronizadas 16 E 1 cruce 10.0005995553 secundario 0 carga 0 fuente 0 errMax 7.00550728538e-14 retornoMax 0.069055974897
+sincronizadas 32 E 1 cruce 10.0003007581 secundario 0 carga 0 fuente 0 errMax 8.29336599395e-14 retornoMax 0.0710093164297
+cuarto 16 E 0.000976865766982 cruce 1.99804626847 secundario 0.999023134233 carga 0 fuente 0 errMax 4.8960835386e-14 retornoMax 0.0345279874485
+opuestas 16 E 1.1029263366e-295 cruce 1 secundario 1 carga 0 fuente 0 errMax 1.04360964315e-14 retornoMax 1.21875254293e-34
+extraccion 16 E 0.348662288531 cruce 6.51337711469 secundario 0 carga 0.651337711469 fuente 0 errMax 8.35997937543e-14 retornoMax 0.0621503774073
+duplicador 16 E 1025.24225203 cruce 1024.24225203 secundario 0 carga 0 fuente 1024.24225203 errMax 1.54614099301e-11 retornoMax 1.92256117479

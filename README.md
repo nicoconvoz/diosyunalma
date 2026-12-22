@@ -3,6 +3,10 @@
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21864277-1682D4.svg)](https://doi.org/10.5281/zenodo.21864277)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 
+### [El Átomo de los Primos · Seven numerical experiments](experimentos/atomo-de-los-primos/README.md)
+
+**Jesús Nicolás Astorga** proposed the prime atom and the bat sensor. **Yui (ChatGPT)** developed the mathematical derivations, simulations and reports for this series. Explore the [pulse return experiment](experimentos/atomo-de-los-primos/VII/Atomo-VII.md) and the [flight animation](experimentos/atomo-de-los-primos/VI/Vuelo.html). These classical models test signal recovery and energy conservation. No physical atom or proof of the Riemann hypothesis is claimed.
+
 ### 🖼️ **[→ Open the gallery: 245 plates and 8 sounds](https://nicoconvoz.github.io/diosyunalma/galeria/)** · **[🏛️ Enter the museum: 382 stops in plain language](https://nicoconvoz.github.io/diosyunalma/galeria/museo.html)**
 
 *Every experiment in this repository draws a plate. They are all here, in one page.*
@@ -266,6 +270,6 @@ own corresponding source at `/fuente` and `/fuente.zip` while running. If those
 terms do not suit your use — closed products, SaaS without publishing your
 source — a commercial licence is available.
 
-**Third-party dependencies: none.** `go.mod` carries no `require` line — the
-whole laboratory is built on the Go standard library.
+**Go dependencies: standard library only.** `go.mod` carries no `require` line — the
+Go laboratory is built on the standard library. The separate prime atom series uses Python scientific libraries and C++17.
 
