@@ -6,7 +6,7 @@
 
 [Ver el ensayo del retorno](VII/Atomo-VII.md) · [Descargar la animación de la parte VI](VI/Vuelo.html) · [Notas de la versión](../../docs/registro/NOTAS-RELEASE-1.19.0.md)
 
-## Las siete preguntas
+## Las ocho preguntas
 
 | Informe | Pregunta | Resultado y material |
 |---|---|---|
@@ -17,6 +17,7 @@
 | [V · Costura](V/Atomo-V.md) | ¿Se multiplica la energía al circular? | Un contador registra varias veces la misma energía. [Lámina](V/Atomo-V.png) |
 | [VI · Vuelo](VI/Atomo-VI.md) | ¿Podemos reunir el pulso disperso? | Con memoria y reemisión ideal se concentra el 99,9998 % de la energía en una muestra. |
 | [VII · Retorno](VII/Atomo-VII.md) | ¿Hace falta grabar la salida? | Se puede invertir la evolución completa o compensar cada rama. La segunda opción equivale a un retardo simple. |
+| [VIII · Telar e Hiperespacio](VIII/README.md) | ¿Cuándo se oye el borde de la cadena? | En el paso 33 para 17 sitios. [Verificador](VIII/telar_verificado.py) y [salida](VIII/resultados.txt). |
 
 ## Cómo repetir la prueba más corta
 
@@ -29,7 +30,7 @@ python paralelo.py
 
 Comparar con [la salida de referencia](VII/salida_paralela.txt). Para el pulso con ambas correcciones, la energía del puerto debe acercarse a 1 y el error de onda a cero. Los últimos decimales pueden variar.
 
-Cada informe conserva las instrucciones y observaciones del ensayo original previo a la publicación. Trabajar en una copia de cada carpeta porque los programas regeneran archivos. La serie completa usa NumPy, SciPy, mpmath, Matplotlib y un compilador C++17. La parte II trae sus dos entradas de I. Las partes V a VII incluyen copias idénticas de la tabla de IV.
+Cada informe conserva las instrucciones y observaciones del ensayo original previo a la publicación. Trabajar en una copia de cada carpeta porque los programas regeneran archivos. VIII usa python-flint 0.9.0. Las partes I a VII usan NumPy, SciPy, mpmath, Matplotlib y un compilador C++17. La parte II trae sus dos entradas de I. Las partes V a VII incluyen copias idénticas de la tabla de IV.
 
 Para aligerar la descarga, los CSV grandes se generan localmente. En IV ejecutar ensamble.py y espejo.py para obtener el barrido y el control. En V ejecutar costura y en VI ejecutar vuelo para producir sus registros. Para ver la animación basta abrir Vuelo.html en un navegador local.
 

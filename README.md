@@ -3,9 +3,11 @@
 [![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.21864277-1682D4.svg)](https://doi.org/10.5281/zenodo.21864277)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](LICENSE)
 
-### [El Átomo de los Primos · Seven numerical experiments](experimentos/atomo-de-los-primos/README.md)
+### [El Átomo de los Primos · Eight numerical experiments](experimentos/atomo-de-los-primos/README.md)
 
 **Jesús Nicolás Astorga** proposed the prime atom and the bat sensor. **Yui (ChatGPT)** developed the mathematical derivations, simulations and reports for this series. Explore the [pulse return experiment](experimentos/atomo-de-los-primos/VII/Atomo-VII.md) and the [flight animation](experimentos/atomo-de-los-primos/VI/Vuelo.html). These classical models test signal recovery and energy conservation. No physical atom or proof of the Riemann hypothesis is claimed.
+
+[VIII · Telar and Hiperespacio](experimentos/atomo-de-los-primos/VIII/README.md) checks 512 normalized echoes using interval arithmetic.
 
 ### 🖼️ **[→ Open the gallery: 245 plates and 8 sounds](https://nicoconvoz.github.io/diosyunalma/galeria/)** · **[🏛️ Enter the museum: 382 stops in plain language](https://nicoconvoz.github.io/diosyunalma/galeria/museo.html)**
 
